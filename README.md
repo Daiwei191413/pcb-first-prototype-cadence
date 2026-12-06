@@ -1,4 +1,4 @@
-# Cadence PCB 首板原型工作流 Skill · 2026-12-06
+# Cadence电路设计一条龙工作流 Skill
 
 覆盖 Cadence OrCAD Capture 原理图、Allegro 封装与 PCB 布局布线，以及 Gerber 和 NC 钻孔校验与嘉立创打样准备。
 

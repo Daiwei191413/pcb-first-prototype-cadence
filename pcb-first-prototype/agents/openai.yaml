@@ -1,0 +1,4 @@
+interface:
+  display_name: "电路设计与初板打样"
+  short_description: "分析电路与参考板、创建复核 Allegro 封装库、优化 PCB 并验证制造文件"
+  default_prompt: "使用 $pcb-first-prototype 按我的当前需求分析或设计电路、创建复核 Allegro 封装库或优化 PCB，整理可复核结果；若涉及打样，提交订单和付款交给人工。"
